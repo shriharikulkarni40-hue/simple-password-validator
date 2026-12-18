@@ -1,0 +1,35 @@
+# Compiled C binaries & build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.dylib
+backend/validator_server
+backend/validator_server.exe
+
+# Environment variables, secrets, keys & tokens
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*secret*
+*credentials*
+
+# Node / package dependencies
+node_modules/
+npm-debug.log*
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
